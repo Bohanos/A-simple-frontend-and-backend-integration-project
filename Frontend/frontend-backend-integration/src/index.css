@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    max-width: 600px;
+    margin: 10rem auto;
+    height: 50vh;
+    padding: 5px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    background-color: #1c1b5e;
+}
+
+h1 {
+    color: #fff;
+}
+p {
+    color: #fff;
+    font-size: 1.2em;
+    margin-top: 20px;
+}
+form {
+    color: orange;
+    height: 70%;
+    max-width: 400px;
+    margin: 2% auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+button {
+    padding: 10px;
+    background-color: #fff;
+    color: #1c1b5e;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
